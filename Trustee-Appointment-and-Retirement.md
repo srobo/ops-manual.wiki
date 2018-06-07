@@ -1,6 +1,6 @@
-# Trustee Appointment and Retirement Notes
+This is a list of notes for things that need to be done when a Trustee is Appointed or Retired.
 
-## Appointment
+# Appointment
 
 1. Follow the instructions specified in the constitution to select appropriate trustees and appoint them.
 1. Add as a trustee on the Charity Commission website.
@@ -12,7 +12,7 @@
 1. Add to Mail Chimp account.
 1. Add to GH org and Trustees Team.
 
-## Retirement
+# Retirement
 
 1. Accept resignation if constitution requirements met (leaves at least two trustees).
 1. Remove as a trustee on the Charity Commission webiste.
