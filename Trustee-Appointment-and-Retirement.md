@@ -11,6 +11,7 @@ This is a list of notes for things that need to be done when a Trustee is Appoin
 1. Add to ops-manual wiki homepage.
 1. Add to Mail Chimp account.
 1. Add to GH org and Trustees Team.
+1. Add to Ops Manual 'about' page.
 
 # Retirement
 
@@ -22,3 +23,4 @@ This is a list of notes for things that need to be done when a Trustee is Appoin
 1. Remove from ops-manual wiki homepage.
 1. Remove from Mail Chimp account.
 1. Remove from GH Trustees Team.
+1. Remove from Ops Manual 'about' page.
