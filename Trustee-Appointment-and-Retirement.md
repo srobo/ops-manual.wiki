@@ -12,6 +12,7 @@ This is a list of notes for things that need to be done when a Trustee is Appoin
 1. Add to Mail Chimp account.
 1. Add to GH org and Trustees Team.
 1. Add to Ops Manual 'about' page.
+1. Add to LastPass group.
 
 # Retirement
 
@@ -24,3 +25,4 @@ This is a list of notes for things that need to be done when a Trustee is Appoin
 1. Remove from Mail Chimp account.
 1. Remove from GH Trustees Team.
 1. Remove from Ops Manual 'about' page.
+1. Revoke LastPass access and change passwords of all services recorded in LastPass.
