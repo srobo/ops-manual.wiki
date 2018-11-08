@@ -13,3 +13,4 @@ This is a list of things that are general used by/useful for the Trustees.
   * Live: https://srobo.gitbook.io/ops-manual/
   * Repo: https://github.com/srobo/ops-manual/
 * Passwords: [Add URL of password repo/some new password management solution]
+* studentrobotics.org and srobo.org are registered with https://www.namecheap.com/. The DNS is hosted by www.linode.com.
