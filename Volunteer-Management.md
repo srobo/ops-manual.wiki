@@ -11,5 +11,8 @@
 2. Add to GitHub https://github.com/orgs/srobo.
 
 ## Volunteer
+
 1. Add to Mailchimp volunteer mailing list
-2. 
+2. Send welcome email
+3. Record personal details on volunteer register
+
