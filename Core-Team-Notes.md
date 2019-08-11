@@ -1,1 +1,0 @@
-Some members of the Core Team have read access to the organisation budget (to refer to historical competition program budgets). This access needs to be managed sensibly across incarnations of the Core Team.
