@@ -18,7 +18,7 @@ A Trustee of the charity. They are appointed by a vote of the existing Trustees.
 
 
 ## Committee Member
-A Committee Member of one of the charity's operating teams. They are appointed by the Trustees through a process defined in the ops manaual. The process varies depending on the specific committee. Their responsibilities are defined in the ops manual on the page specific to their area of operation.
+A Committee Member of one of the charity's operating teams. They are appointed by the Trustees through a process defined in the ops manual. The process varies depending on the specific committee. Their responsibilities are defined in the ops manual on the page specific to their area of operation.
 
 ### Attributes
  * Ability to administer the membership of and repositories belonging to the relevant GitHub Team
