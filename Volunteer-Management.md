@@ -142,6 +142,6 @@ Triggered by:
 1. Revoke access to the volunteer register
 1. Revoke access to the financial accounting ssytem
 1. Remove from the bank account
-1. Revoke LastPass access and change passwords of all services recorded in LastPass
+1. Revoke LastPass access and change passwords of all services recorded in LastPass (if they are the LastPass Family 'owner', transfer ownership to another Trustee).
 1. Follow the procedure for standing down as a committee member (where the 'committee' and 'team' is the Trustees)
 
