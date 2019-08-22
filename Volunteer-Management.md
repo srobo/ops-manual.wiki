@@ -138,7 +138,16 @@ Triggered by:
 
 1. Only accept resignation if constitution requirements met (leaves at least two trustees)
 1. Remove as a trustee on the Charity Commission webiste
-1. Remove name from ops-manual wiki homepage and bio from the about page
+1. Remove biography from the about page
+   1. Go to https://app.gitbook.com/@srobo/s/ops-manual/)
+   1. Select 'In Development' from the drop down menu underneath the Student Robotics logo to select the version to edit.
+   1. Click the pencil icon in the bottom right of the page to edit.
+   1. Go to the 'About the Charity' page.
+   1. Remove the name heading and the biography.
+   1. Go to the 'Changelog' page.
+   1. Add an entry to the changelog to say that the specific trustee was removed.
+   1. Click the tick icon in the bottom right of the page to save the changes.
+   1. Follow the instructions on the 'Miscellaneous' to complete the release.
 1. Revoke access to the volunteer register
 1. Revoke access to the financial accounting ssytem
 1. Remove from the bank account
