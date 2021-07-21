@@ -1,0 +1,1 @@
+The members of the charity operate under its constitution. The list of members is available for inspection by contacting the Trustees. 
