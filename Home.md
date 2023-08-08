@@ -1,3 +1,5 @@
+Note; the entirity of this wiki section is superseded by what is stated in the live ops-manual.
+
 # Trustees' Docs
 
 ## Useful links for Trustees
