@@ -1,4 +1,4 @@
-Note; the entirity of this wiki section is superseded by what is stated in the live ops-manual. Sections of this wiki may also be superseded by other SR documentation (e.g. the runbook). This wiki now largely exists for historical reference.
+**Note**: the entirety of this wiki section is superseded by what is stated in the [live ops-manual](https://opsmanual.studentrobotics.org/). Sections of this wiki may also be superseded by other SR documentation (e.g. the runbook). This wiki now largely exists for historical reference.
 
 # Trustees' Docs
 
